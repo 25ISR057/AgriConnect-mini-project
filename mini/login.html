@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriConnect – Sign In</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .rule-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--text-mid);
+      margin-bottom: 0.25rem;
+      transition: color 0.2s;
+    }
+    .rule-item .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #ccc;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+    .rule-item.pass { color: var(--green-light); }
+    .rule-item.pass .dot { background: var(--green-light); }
+  </style>
+</head>
+<body>
+
+<div class="login-page">
+  <div style="width:100%;max-width:420px;">
+
+    <!-- BACK LINK -->
+    <div style="text-align:center;margin-bottom:1.5rem;">
+      <a href="index.html" style="color:rgba(245,240,232,0.7);text-decoration:none;font-size:0.88rem;">← Back to AgriConnect</a>
+    </div>
+
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-icon">🌱</div>
+        <h2>Welcome Back</h2>
+        <p>Sign in to your AgriConnect account</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+
+        <!-- USERNAME -->
+        <div class="mb-3">
+          <label class="form-label" for="username">Username</label>
+          <input type="text" class="form-control" id="username" placeholder="your_username" autocomplete="username" required />
+          <div class="invalid-feedback">Username must be 3–20 characters (letters, numbers, underscore).</div>
+          <div style="font-size:0.75rem;color:var(--text-mid);margin-top:0.3rem;">Letters, numbers, underscore only. 3–20 chars.</div>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="mb-3">
+          <label class="form-label" for="email">Email Address</label>
+          <input type="email" class="form-control" id="email" placeholder="you@example.com" autocomplete="email" required />
+          <div class="invalid-feedback">Enter a valid email address (e.g. name@domain.com).</div>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="mb-2">
+          <label class="form-label" for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" class="form-control" id="password" placeholder="Min 6 chars, letter + number" autocomplete="current-password" required style="padding-right:3rem;" />
+            <button type="button" class="toggle-pw" id="togglePw" title="Show/hide password">👁</button>
+          </div>
+          
+
+        <!-- STRENGTH BAR -->
+        <div class="mb-1">
+           <div class="strength-bar" id="strengthBar"><div class="strength-fill"></div></div>
+          <div class="strength-label" id="strengthLabel"></div>
+        </div>
+
+    
+
+        <!-- REMEMBER + FORGOT -->
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="rememberMe" />
+            <label class="form-check-label" for="rememberMe">Remember me</label>
+          </div>
+          <a href="#" style="font-size:0.85rem;color:var(--green-light);text-decoration:none;">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-submit">Sign In</button>
+
+      </form>
+
+      <!-- DIVIDER -->
+      <div style="display:flex;align-items:center;gap:1rem;margin:1.5rem 0;">
+        <div style="flex:1;height:1px;background:rgba(0,0,0,0.1);"></div>
+        <span style="font-size:0.8rem;color:var(--text-mid);">or continue with</span>
+        <div style="flex:1;height:1px;background:rgba(0,0,0,0.1);"></div>
+      </div>
+
+      <!-- SOCIAL LOGIN (decorative) -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin-bottom:1rem;">
+        <button type="button" onclick="alert('Google login not implemented in this demo.')" style="background:var(--cream);border:1.5px solid rgba(0,0,0,0.1);border-radius:10px;padding:0.7rem;font-size:0.85rem;cursor:pointer;color:var(--text-dark);transition:all 0.2s;" onmouseover="this.style.borderColor='var(--green-light)'" onmouseout="this.style.borderColor='rgba(0,0,0,0.1)'">
+          🔵 Google
+        </button>
+        <button type="button" onclick="alert('Phone login not implemented in this demo.')" style="background:var(--cream);border:1.5px solid rgba(0,0,0,0.1);border-radius:10px;padding:0.7rem;font-size:0.85rem;cursor:pointer;color:var(--text-dark);transition:all 0.2s;" onmouseover="this.style.borderColor='var(--green-light)'" onmouseout="this.style.borderColor='rgba(0,0,0,0.1)'">
+          📱 Phone OTP
+        </button>
+      </div>
+
+      <div class="login-footer">
+        Don't have an account? <a href="#">Register for free</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:1.5rem;font-size:0.78rem;color:rgba(245,240,232,0.45);">
+      Protected by AgriConnect Security · <a href="#" style="color:rgba(245,240,232,0.45);">Privacy Policy</a>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Live password rule checkers
+  const pwEl = document.getElementById('password');
+  const rules = {
+    len:    { el: document.getElementById('rule-len'),    test: v => v.length >= 6 },
+    letter: { el: document.getElementById('rule-letter'), test: v => /[A-Za-z]/.test(v) },
+    digit:  { el: document.getElementById('rule-digit'),  test: v => /\d/.test(v) },
+  };
+
+  if (pwEl) {
+    pwEl.addEventListener('input', () => {
+      const v = pwEl.value;
+      Object.values(rules).forEach(r => {
+        r.el.classList.toggle('pass', r.test(v));
+      });
+    });
+  }
+</script>
+</body>
+</html>

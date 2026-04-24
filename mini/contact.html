@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriConnect – Contact</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🌱 Agri<span>Connect</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2"><a class="nav-link btn-login" href="login.html">Sign In</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="container">
+    <span class="hero-badge">Get In Touch</span>
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you — farmers, partners, and curious minds alike</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="py-section bg-cream">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <!-- FORM -->
+      <div class="col-lg-7">
+        <div class="contact-form-wrap">
+          <h3 style="font-family:'Playfair Display',serif;color:var(--green-deep);margin-bottom:0.4rem;">Send Us a Message</h3>
+          <p style="color:var(--text-mid);font-size:0.9rem;margin-bottom:1.8rem;">We typically reply within 24 hours on business days.</p>
+
+          <div class="alert-success-custom" id="contactSuccess">
+            ✅ Thank you! Your message has been sent. We'll be in touch soon.
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label" for="name">Full Name *</label>
+              <input type="text" class="form-control" id="name" placeholder="e.g. Ravi Kumar" required />
+              <div class="invalid-feedback">Please enter your full name (letters only, 2–50 characters).</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label" for="email">Email Address *</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required />
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label" for="phone">Phone Number <span style="font-weight:300;color:var(--text-mid)">(optional)</span></label>
+              <input type="tel" class="form-control" id="phone" placeholder="+91 98765 43210" />
+              <div class="invalid-feedback">Enter a valid phone number.</div>
+            </div>
+
+           
+
+            <div class="mb-4">
+              <label class="form-label" for="message">Message *</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Tell us how we can help you…" required></textarea>
+              <div class="invalid-feedback">Please enter at least 10 characters.</div>
+            </div>
+
+            <button type="submit" class="btn-submit">🌱 Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- INFO PANEL -->
+      <div class="col-lg-5">
+        <div class="contact-info-card">
+          <h4>📞 Reach Us Directly</h4>
+
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <h6>Office Address</h6>
+              <p>AgriConnect Hub, Gandhipuram,<br>Coimbatore – 641012, Tamil Nadu</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <h6>Toll-Free Helpline</h6>
+              <p>1800-123-4567<br><span style="font-size:0.8rem;opacity:0.65">Mon–Sat, 8 AM – 6 PM</span></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">
+              <h6>Email</h6>
+              <p>hello@agriconnect.in<br>support@agriconnect.in</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">💬</div>
+            <div class="info-text">
+              <h6>WhatsApp</h6>
+              <p>+91 98765 43210<br><span style="font-size:0.8rem;opacity:0.65">Send "HELP" to get started</span></p>
+            </div>
+          </div>
+
+          <hr style="border-color:rgba(255,255,255,0.1);margin:1.5rem 0;" />
+
+          <h6 style="color:var(--green-pale);font-size:0.8rem;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1rem;">Follow Us</h6>
+          <div style="display:flex;gap:0.8rem;">
+            <a href="#" style="width:38px;height:38px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--cream);text-decoration:none;font-size:0.9rem;transition:all 0.2s;">f</a>
+            <a href="#" style="width:38px;height:38px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--cream);text-decoration:none;font-size:0.9rem;">𝕏</a>
+            <a href="#" style="width:38px;height:38px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--cream);text-decoration:none;font-size:0.9rem;">📸</a>
+            <a href="#" style="width:38px;height:38px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--cream);text-decoration:none;font-size:0.9rem;">▶</a>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div style="margin-top:1.5rem;">
+          <h5 style="font-family:'Playfair Display',serif;color:var(--green-deep);margin-bottom:1rem;">Frequently Asked</h5>
+          <div class="accordion" id="faqAccordion">
+            <div style="background:var(--white);border:1px solid rgba(74,140,92,0.12);border-radius:10px;margin-bottom:0.6rem;overflow:hidden;">
+              <button style="width:100%;text-align:left;background:none;border:none;padding:1rem;color:var(--green-deep);font-size:0.9rem;font-weight:500;cursor:pointer;" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Is AgriConnect free to use?
+              </button>
+              <div id="faq1" class="collapse">
+                <p style="padding:0 1rem 1rem;font-size:0.85rem;color:var(--text-mid);margin:0;">Yes! All farming guides and seasonal information on AgriConnect are completely free. We also offer a premium plan for personalized advisory services.</p>
+              </div>
+            </div>
+            <div style="background:var(--white);border:1px solid rgba(74,140,92,0.12);border-radius:10px;margin-bottom:0.6rem;overflow:hidden;">
+              <button style="width:100%;text-align:left;background:none;border:none;padding:1rem;color:var(--green-deep);font-size:0.9rem;font-weight:500;cursor:pointer;" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Can I get advice in my local language?
+              </button>
+              <div id="faq2" class="collapse">
+                <p style="padding:0 1rem 1rem;font-size:0.85rem;color:var(--text-mid);margin:0;">We currently support English, Tamil, Hindi, and Telugu. More regional languages are being added soon based on user demand.</p>
+              </div>
+            </div>
+            <div style="background:var(--white);border:1px solid rgba(74,140,92,0.12);border-radius:10px;overflow:hidden;">
+              <button style="width:100%;text-align:left;background:none;border:none;padding:1rem;color:var(--green-deep);font-size:0.9rem;font-weight:500;cursor:pointer;" data-bs-toggle="collapse" data-bs-target="#faq3">
+                How do I report incorrect information?
+              </button>
+              <div id="faq3" class="collapse">
+                <p style="padding:0 1rem 1rem;font-size:0.85rem;color:var(--text-mid);margin:0;">Use the contact form above to flag any information you feel is inaccurate. Our agronomist team will review and update within 48 hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
